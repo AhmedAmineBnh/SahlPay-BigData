@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+data/transactions_history.jsonl
+.env
