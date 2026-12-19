@@ -4,6 +4,13 @@ import random
 import argparse
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
+import sys
+
+if "--mode" in sys.argv:
+    if sys.argv[sys.argv.index("--mode") + 1] == "kafka":
+        from producer_stream import main
+        main()
+        sys.exit(0)
 
 random.seed(42)
 
